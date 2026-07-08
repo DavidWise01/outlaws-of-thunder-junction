@@ -4,6 +4,6 @@ slug  : outlaws-of-thunder-junction
 seal  : ab5adec3f3fd80004171d7f8b08b517b5b508ae161317944ff684cd553ece4be
 prev  : 3e68883b26f3bd24b621b74b1be2e7f00f53db9d6c8cacc971222e77a0b0e719
 link  : d80b52af535e28f6d87604e575ff88e5dd47d67d7176c20cd43340d9baeec5f2
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
